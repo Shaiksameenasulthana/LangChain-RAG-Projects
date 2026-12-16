@@ -1,0 +1,12 @@
+[
+  {"question": "How long do I have to ask for a refund on an annual plan?", "expected_keyword": "30 days"},
+  {"question": "Can monthly plans be refunded?", "expected_keyword": "not refundable"},
+  {"question": "What encryption does Northwind use for stored data?", "expected_keyword": "AES-256"},
+  {"question": "How often are backups taken?", "expected_keyword": "every 6 hours"},
+  {"question": "How fast is the first response for Premium customers?", "expected_keyword": "30 minutes"},
+  {"question": "How many team members does the Growth plan include?", "expected_keyword": "25 team"},
+  {"question": "What is the API rate limit?", "expected_keyword": "600 per minute"},
+  {"question": "What happens when the API limit is exceeded?", "expected_keyword": "429"},
+  {"question": "How do I escalate a ticket that was not answered in time?", "expected_keyword": "ESCALATE"},
+  {"question": "When is customer data deleted after closing an account?", "expected_keyword": "90 days"}
+]

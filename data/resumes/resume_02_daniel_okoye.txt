@@ -1,0 +1,20 @@
+Daniel Okoye
+Email: daniel.okoye@example.com | Location: Lagos, Nigeria (synthetic sample resume)
+
+SUMMARY
+Machine learning engineer with 6 years of experience shipping NLP and recommendation models.
+
+EXPERIENCE
+Senior ML Engineer, Finlytics (2022-2025)
+- Fine-tuned transformer models for document classification; deployed with FastAPI and Docker.
+- Built a retrieval-augmented generation (RAG) assistant over internal policy documents using
+  LangChain, FAISS and OpenAI embeddings.
+- Set up MLflow experiment tracking and CI pipelines on GitHub Actions.
+ML Engineer, ShopStream (2019-2022)
+- Trained recommendation models in PyTorch and served them on AWS.
+
+SKILLS
+Python, PyTorch, LangChain, RAG, FAISS, FastAPI, Docker, AWS, MLflow, NLP
+
+EDUCATION
+M.Sc. Computer Science, Example Institute of Technology

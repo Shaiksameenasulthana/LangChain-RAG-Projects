@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langchain-rag-projects"
+version = "1.0.0"
+description = "Document Q&A with citations, safe text-to-SQL, and resume matching built with LangChain"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "langchain-core>=1.0",
+  "langchain-openai>=1.0",
+  "langchain-community>=0.4",
+  "langchain-text-splitters>=1.0",
+  "faiss-cpu>=1.8",
+  "pypdf>=4.0",
+  "rank-bm25>=0.2.2",
+  "sqlalchemy>=2.0",
+  "pydantic>=2.0",
+  "python-dotenv>=1.0",
+  "numpy>=1.26",
+]
+
+[project.scripts]
+rag = "rag_projects.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

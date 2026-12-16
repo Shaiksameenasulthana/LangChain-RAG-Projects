@@ -1,0 +1,17 @@
+Mei Tanaka
+Email: mei.tanaka@example.com | Location: Osaka, Japan (synthetic sample resume)
+
+SUMMARY
+Frontend developer with 5 years of experience building accessible React applications.
+
+EXPERIENCE
+Frontend Developer, PixelWorks (2020-2025)
+- Built component libraries in React and TypeScript used by 8 product teams.
+- Improved page load time by 40% through code splitting and image optimisation.
+- Wrote end-to-end tests with Playwright and led accessibility (WCAG) audits.
+
+SKILLS
+JavaScript, TypeScript, React, CSS, Playwright, accessibility, Figma
+
+EDUCATION
+B.Eng. Information Engineering, Example University of Osaka

@@ -1,0 +1,17 @@
+Tom Hughes
+Email: tom.hughes@example.com | Location: Leeds, United Kingdom (synthetic sample resume)
+
+SUMMARY
+DevOps engineer with 8 years of experience running cloud infrastructure at scale.
+
+EXPERIENCE
+Lead DevOps Engineer, CloudNest (2017-2025)
+- Managed Kubernetes clusters on AWS serving 50 million requests per day.
+- Wrote Terraform modules and GitHub Actions pipelines used across 30 services.
+- Introduced monitoring with Prometheus and Grafana, cutting incident response time in half.
+
+SKILLS
+Kubernetes, Docker, Terraform, AWS, CI/CD, Prometheus, Grafana, Linux, Python
+
+EDUCATION
+B.Sc. Software Engineering, Example University of Leeds

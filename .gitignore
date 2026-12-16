@@ -1,0 +1,26 @@
+# Secrets - never commit these
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Generated artifacts
+vectorstore/
+*.faiss
+*.pkl
+data/*.db
+data/docs/*
+!data/docs/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

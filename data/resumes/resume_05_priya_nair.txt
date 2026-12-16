@@ -1,0 +1,17 @@
+Priya Nair
+Email: priya.nair@example.com | Location: Kochi, India (synthetic sample resume)
+
+SUMMARY
+Junior data scientist with 1.5 years of experience in predictive modelling and text analytics.
+
+EXPERIENCE
+Data Scientist, HealthBridge (2024-2025)
+- Built a scikit-learn model predicting appointment no-shows (AUC 0.81).
+- Created a sentiment analysis pipeline on patient feedback using Python and spaCy.
+- Presented findings with Tableau dashboards to clinic managers.
+
+SKILLS
+Python, scikit-learn, pandas, spaCy, SQL, Tableau, statistics, NLP
+
+EDUCATION
+M.Sc. Data Science, Example University of Kerala

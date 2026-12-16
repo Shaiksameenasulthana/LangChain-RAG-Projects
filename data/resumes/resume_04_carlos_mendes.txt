@@ -1,0 +1,17 @@
+Carlos Mendes
+Email: carlos.mendes@example.com | Location: Lisbon, Portugal (synthetic sample resume)
+
+SUMMARY
+Data engineer with 7 years of experience designing batch and streaming pipelines.
+
+EXPERIENCE
+Data Engineer, LogiMove (2018-2025)
+- Designed Airflow pipelines moving 2 TB per day into a Snowflake warehouse.
+- Built Kafka streaming jobs in Python and Spark for real-time shipment tracking.
+- Wrote dbt models and data-quality tests; reduced failed loads by 70%.
+
+SKILLS
+Python, SQL, Apache Airflow, Spark, Kafka, Snowflake, dbt, AWS, Terraform
+
+EDUCATION
+B.Sc. Computer Science, Example University of Lisbon

@@ -1,0 +1,17 @@
+Asha Verma
+Email: asha.verma@example.com | Location: Pune, India (synthetic sample resume)
+
+SUMMARY
+Data analyst with 4 years of experience turning business data into dashboards and decisions.
+
+EXPERIENCE
+Data Analyst, BrightRetail (2021-2025)
+- Built Power BI dashboards tracking sales, returns and inventory for 120 stores.
+- Wrote SQL (PostgreSQL) queries and automated weekly reports with Python and pandas.
+- Ran A/B tests on promotions and presented results to the merchandising team.
+
+SKILLS
+SQL, Python, pandas, Power BI, Excel, A/B testing, data cleaning, statistics
+
+EDUCATION
+B.Sc. Statistics, Example University of Pune
